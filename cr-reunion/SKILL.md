@@ -8,7 +8,7 @@ argument-hint: [séance | meeting_id Attio | repo-mission | follow-up <transcrip
 allowed-tools: Bash Read Write
 ---
 
-> **Version publique de ma skill de compte rendu, telle que je m'en sers.** Publiée le 04/12/2026 par William Bétis (Triade Ops).
+> **Version publique de ma skill de compte rendu, telle que je m'en sers.** Publiée le 04/12/2026 par [William Bétis](https://www.linkedin.com/in/william-betis/) (Triade Ops).
 > Ce que j'ai retiré : les noms de mes clients et de leurs interlocuteurs, quelques détails de mission, un commentaire de réglage interne.
 > J'ai aussi retiré les dates et heures des séances, deux chiffres de mission et les phrases dites en séance par mes clients (reformulées).
 > Ce que j'ai gardé : toutes les règles, tous les contrôles, toutes les mesures.

@@ -1,7 +1,7 @@
 # Skills Triade Ops
 
 Les skills Claude Code que j'utilise en mission, publiées telles que je m'en sers.
-William Bétis — [Triade Ops](https://triadeops.com)
+[William Bétis](https://www.linkedin.com/in/william-betis/) — [Triade Ops](https://triadeops.com)
 
 ## pillage — un lien entre, un verdict sort
 

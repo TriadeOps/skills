@@ -6,7 +6,7 @@ argument-hint: "[URL de post / repo / outil] [client ou contexte]"
 allowed-tools: Read Write Edit Bash WebSearch WebFetch
 ---
 
-> **Version publique de ma skill de triage, telle que je m'en sers.** Publiée le 04/12/2026 par William Bétis (Triade Ops).
+> **Version publique de ma skill de triage, telle que je m'en sers.** Publiée le 04/12/2026 par [William Bétis](https://www.linkedin.com/in/william-betis/) (Triade Ops).
 > Ce que j'ai retiré : les noms de mes clients, les éditeurs et personnes audités, les identifiants de posts (tronqués), mes chemins de poste.
 > Ce que j'ai gardé : toutes les règles, tous les contrôles, toutes les mesures et leurs dates.
 >
